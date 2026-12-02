@@ -6,6 +6,27 @@
 
 export const RELEASES = [
   {
+    v: '1.8.6', date: '2026-12-03', at: '2026-12-02T17:36:00Z',
+    notes: {
+      en: [
+        "Content update from MOA: 34 new articles, 24,770 in all (fetched 2026-12-03).",
+        "6 articles MOA no longer lists were removed.",
+      ],
+      zht: [
+        "農業部內容更新：新增 34 篇文章，共 24,770 篇（2026-12-03 擷取）。",
+        "移除 6 篇農業部已不再列出的文章。",
+      ],
+      zh: [
+        "农业部内容更新：新增 34 篇文章，共 24,770 篇（2026-12-03 撷取）。",
+        "移除 6 篇农业部已不再列出的文章。",
+      ],
+      ms: [
+        "Kemas kini kandungan daripada MOA: 34 artikel baharu, 24,770 kesemuanya (diambil 2026-12-03).",
+        "6 artikel yang tidak lagi disenaraikan oleh MOA telah dibuang.",
+      ],
+    },
+  },
+  {
     v: '1.8.5', date: '2026-11-24', at: '2026-11-24T06:08:00Z',
     notes: {
       en: [
